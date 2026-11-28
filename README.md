@@ -636,7 +636,7 @@ Alphabetized by system  (25)
 | Mario Kart: Super Circuit | 0.2.1 | 14/11/2026 | [Niecks90/<br>mksc-nx](https://github.com/Niecks90/mksc-nx) | |  |  
 | 🟢 Medabots: Rokusho and Metabee | 0.2.0 | 18/11/2026 | [Niecks90/<br>medabots-nx](https://github.com/Niecks90/medabots-nx) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10950792) |  |  
 | 🟢 Metroid: Zero Mission | 1.4 | 19/11/2026 | [JJTapiaXX/<br>Metroid-Zero-Mission-NX](https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX) | [Link](https://gbatemp.net/threads/metroid-zero-mission-nx.685276/) |  |  
-| Pokemon: FullDex | 1.6 | 16/11/2026 | [mamesj/pokemon-fulldex/](https://github.com/mamesj/pokemon-fulldex/releases/tag/all-games-v2) | |  |  
+| Pokemon: FullDex | 1.8 | 26/11/2026 | [mamesj/pokemon-fulldex/](https://https://github.com/mamesj/fulldex) | |  |  
 | 🟢 Sonic Advance | 0.5.0 | 21/11/2026 | [FurryLilManChild/<br>SonAdvance-nx](https://github.com/FurryLilManChild/SonAdvance-nx) | |  |  
 | Sonic Advance 2 | 0.3 | 16/09/2026 | [boraeskicioglu/<br>sonic_advance2_nx](https://github.com/boraeskicioglu/sonic_advance2_nx) | |  |  
 
